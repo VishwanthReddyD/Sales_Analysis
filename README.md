@@ -4,11 +4,6 @@
 
 The project designs an interactive dashboard for sales team managers of a company selling computer hardware to large businesses to keep track of sales performance of their team. The dashboard project utilizes SQL to clean and explore data and Power BI to create the interactive dashboard.
 
-Dataset Source: [CRM Sales Opportunities on Maven Analytics](https://mavenanalytics.io/data-playground)
-
-Project Link: [Project Page at Maven Analytics](https://mavenanalytics.io/project/18357)
-
-GitHub Link: [GitHub Repo](https://github.com/glambengco/CRM-Sales-Dashboard)
 
 Tools Used: #SQL #PowerBI
 
@@ -285,6 +280,6 @@ Finally, the performance by team has charts that visualize a manager's performan
 
 An interactive dashboard plays a key role for stakeholders to track business performance and make timely data-driven decisions. SQL can be used to profile, clean and explore the data to prepare for dashboard development. Finall, Power BI's ability to connect to SQL databases serves as a useful feature to bridge a data warehouse to reports that inspire imformed business decisions.
 
-The design of my dashboard is inspired by the Maven Sales Challenge winner Kerryn Gresswell's [Sales Snapshot: CRM Insights for Managers project](https://mavenanalytics.io/project/14140).
+The dashboard design incorporates industry best practices for sales performance tracking and CRM insights for managers.
 
 
